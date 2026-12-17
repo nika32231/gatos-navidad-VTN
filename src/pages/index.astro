@@ -1,0 +1,33 @@
+---
+// index.astro: página principal, junta todos los componentes
+import Layout from '../layouts/Layout.astro';
+import Cabecera from '../components/Cabecera.astro';
+import Tarjeta from '../components/Tarjeta.astro';
+import Galeria from '../components/Galeria.astro';
+import Pie from '../components/Pie.astro';
+import Contador from '../components/Contador.jsx';
+---
+
+<Layout titulo="Felicitación navideña gatuna">
+  <Cabecera />
+
+  <main>
+    <!-- Props: título y mensaje que recibe la tarjeta -->
+    <Tarjeta
+      titulo="Feliz Navidad"
+      mensaje="Que estas fiestas estén llenas de risas, buena comida y mucho cariño. ¡Que los gatos os llenen la casa de ronroneos!"
+    />
+
+    <section>
+      <div class="contenedor">
+        <h2>Cuenta atrás</h2>
+        <!-- Componente de React con directiva client:load y prop fecha -->
+        <Contador client:load fecha="2026-12-25" />
+      </div>
+    </section>
+
+    <Galeria />
+  </main>
+
+  <Pie />
+</Layout>

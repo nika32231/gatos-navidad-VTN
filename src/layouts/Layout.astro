@@ -1,0 +1,21 @@
+---
+// Layout.astro: estructura base que comparten todas las páginas
+import '../styles/global.css';
+
+// Prop que recibe desde la página: el título de la pestaña
+const { titulo } = Astro.props;
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <title>{titulo}</title>
+  </head>
+  <body>
+    <!-- Aquí se mete el contenido de cada página -->
+    <slot />
+  </body>
+</html>

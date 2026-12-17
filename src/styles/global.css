@@ -1,0 +1,42 @@
+/* Colores de la felicitación */
+:root {
+  --rojo: #b3262e;
+  --verde: #1f5a3d;
+  --crema: #fff6e8;
+  --oscuro: #2b1d1a;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background: var(--crema);
+  color: var(--oscuro);
+  line-height: 1.6;
+}
+
+/* Caja centrada para el contenido de cada sección */
+.contenedor {
+  width: min(100% - 2rem, 960px);
+  margin-inline: auto;
+}
+
+section {
+  padding: 2.5rem 0;
+}
+
+h1,
+h2 {
+  color: var(--rojo);
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}

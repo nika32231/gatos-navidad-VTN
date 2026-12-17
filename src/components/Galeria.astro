@@ -1,0 +1,40 @@
+---
+// Galeria.astro: galería con las fotos de los gatos
+const fotos = [
+  { src: '/img/cat-under-tree.jpg', alt: 'Gato debajo del árbol de Navidad' },
+  { src: '/img/cat-under-tree-hat.jpg', alt: 'Gato con gorro debajo del árbol' },
+  { src: '/img/cat-present-sleep.jpg', alt: 'Gato durmiendo junto a un regalo' },
+];
+---
+
+<section>
+  <div class="contenedor">
+    <h2>Nuestros gatitos navideños</h2>
+    <div class="galeria">
+      {fotos.map((foto) => <img src={foto.src} alt={foto.alt} />)}
+    </div>
+  </div>
+</section>
+
+<style>
+  .galeria {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .galeria img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 1rem;
+    border: 3px solid var(--verde);
+  }
+
+  /* En ordenador: tres fotos en fila */
+  @media (min-width: 768px) {
+    .galeria {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+</style>
