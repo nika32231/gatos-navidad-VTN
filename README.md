@@ -1,4 +1,4 @@
-# Felicitación navideña gatuna 🐱🎄
+# Felicitación navideña gatuna 
 
 Felicitación navideña digital hecha con Astro y React. Tiene una cabecera, una tarjeta con el mensaje de felicitación, una cuenta atrás hasta Navidad, una galería de gatos y un pie con los deseos para 2027. El diseño se adapta a móvil y a ordenador.
 
