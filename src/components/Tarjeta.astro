@@ -1,12 +1,13 @@
 ---
-// Tarjeta.astro: tarjeta con el mensaje de felicitación
-// Recibe el título y el texto como props desde la página
-const { titulo, mensaje } = Astro.props;
+// Tarjeta.astro: tarjeta con un mensaje
+// Recibe el icono, el título y el texto como props desde la página
+const { icono, titulo, mensaje } = Astro.props;
 ---
 
 <section>
   <div class="contenedor">
     <article class="tarjeta">
+      <span class="icono">{icono}</span>
       <h2>{titulo}</h2>
       <p>{mensaje}</p>
     </article>
@@ -22,6 +23,11 @@ const { titulo, mensaje } = Astro.props;
     max-width: 640px;
     margin-inline: auto;
     text-align: center;
+    box-shadow: 6px 6px 0 var(--dorado);
+  }
+
+  .icono {
+    font-size: 2.5rem;
   }
 
   .tarjeta p {

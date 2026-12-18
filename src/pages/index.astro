@@ -6,14 +6,16 @@ import Tarjeta from '../components/Tarjeta.astro';
 import Galeria from '../components/Galeria.astro';
 import Pie from '../components/Pie.astro';
 import Contador from '../components/Contador.jsx';
+import Nieve from '../components/Nieve.jsx';
 ---
 
 <Layout titulo="Felicitación navideña gatuna">
   <Cabecera />
 
   <main>
-    <!-- Props: título y mensaje que recibe la tarjeta -->
+    <!-- Props: icono, título y mensaje que recibe la tarjeta -->
     <Tarjeta
+      icono="🎁"
       titulo="Feliz Navidad"
       mensaje="Que estas fiestas estén llenas de risas, buena comida y mucho cariño. ¡Que los gatos os llenen la casa de ronroneos!"
     />
@@ -27,7 +29,17 @@ import Contador from '../components/Contador.jsx';
     </section>
 
     <Galeria />
+
+    <!-- La misma tarjeta reutilizada con otras props -->
+    <Tarjeta
+      icono="🐾"
+      titulo="Un deseo gatuno"
+      mensaje="Que no os falte una manta calentita, un rayo de sol y alguien que os rasque detrás de las orejas."
+    />
   </main>
 
   <Pie />
+
+  <!-- Segundo componente de React: botón de nevada, con la prop cantidad -->
+  <Nieve client:load cantidad={30} />
 </Layout>

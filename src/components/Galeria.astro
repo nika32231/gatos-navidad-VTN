@@ -20,7 +20,7 @@ const fotos = [
   .galeria {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 1rem;
+    gap: 1.2rem;
   }
 
   .galeria img {
@@ -28,7 +28,15 @@ const fotos = [
     height: 260px;
     object-fit: cover;
     border-radius: 1rem;
-    border: 3px solid var(--verde);
+    border: 4px solid white;
+    outline: 3px solid var(--verde);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s;
+  }
+
+  /* Al pasar el ratón, la foto se inclina y crece un poco */
+  .galeria img:hover {
+    transform: scale(1.05) rotate(-2deg);
   }
 
   /* En ordenador: tres fotos en fila */

@@ -4,6 +4,7 @@
   --verde: #1f5a3d;
   --crema: #fff6e8;
   --oscuro: #2b1d1a;
+  --dorado: #e0a82e;
 }
 
 * {
@@ -14,7 +15,8 @@
 
 body {
   font-family: Georgia, "Times New Roman", serif;
-  background: var(--crema);
+  background: linear-gradient(180deg, var(--crema) 0%, #ffe6cc 100%);
+  background-attachment: fixed;
   color: var(--oscuro);
   line-height: 1.6;
 }
@@ -34,9 +36,51 @@ h2 {
   color: var(--rojo);
   text-align: center;
   margin-bottom: 1rem;
+  text-shadow: 1px 1px 0 var(--dorado);
 }
 
 img {
   max-width: 100%;
   display: block;
+}
+
+/* Nevada (la usa el componente de React Nieve.jsx) */
+.nieve {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.copo {
+  position: absolute;
+  top: -2rem;
+  animation: caer linear infinite;
+}
+
+@keyframes caer {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+  }
+}
+
+/* Botón de la nevada */
+.boton-nieve {
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  z-index: 20;
+  background: var(--rojo);
+  color: var(--crema);
+  border: 2px solid var(--dorado);
+  border-radius: 2rem;
+  padding: 0.6rem 1.2rem;
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.boton-nieve:hover {
+  background: var(--verde);
 }
